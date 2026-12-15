@@ -1,0 +1,12 @@
+work/checkpoints/*
+!work/checkpoints/.gitkeep
+work/logs/*
+!work/logs/.gitkeep
+work/hdfs-downloads/*
+!work/hdfs-downloads/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+desktop.ini
+TP_KAFKA*.pdf
